@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Hello, I'm Ruoxi Wang, Data Analyst in Paris with a background in law and finance" width="100%">
+  <img src="assets/banner.png" alt="Hello, I'm Ruoxi Wang, Data Analyst in Paris with a background in law" width="100%">
 </p>
 
 <p align="center">
