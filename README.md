@@ -30,6 +30,7 @@ I would love to join a team in **Paris**, ideally in legal tech, data governance
 <p>
   <img src="https://img.shields.io/badge/SQL-26314F?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
   <img src="https://img.shields.io/badge/Python-26314F?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Jupyter-26314F?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
   <img src="https://img.shields.io/badge/BigQuery-26314F?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery">
   <img src="https://img.shields.io/badge/dbt-26314F?style=flat-square&logo=dbt&logoColor=white" alt="dbt">
   <img src="https://img.shields.io/badge/Fivetran-26314F?style=flat-square&logo=fivetran&logoColor=white" alt="Fivetran">
