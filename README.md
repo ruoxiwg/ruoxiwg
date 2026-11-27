@@ -1,56 +1,46 @@
-<h1 align="center">Hi, I'm Ruoxi 👋</h1>
-<p align="center"><b>Data Analyst · Law & Finance background</b> · Paris<br>
-<i>From legal reasoning to data reasoning: rigour, structure and clear answers.</i></p>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/ruoxi-wang-157840175/"><img src="https://img.shields.io/badge/LinkedIn-Ruoxi%20Wang-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:ruoxiwg@gmail.com"><img src="https://img.shields.io/badge/Email-ruoxiwg%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open%20to-Data%20Analyst%20roles%20in%20Paris-2EA44F?style=flat" alt="Open to opportunities">
+  <img src="assets/banner.png" alt="Hello, I'm Ruoxi Wang, Data Analyst in Paris with a background in law and finance" width="100%">
 </p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/ruoxi-wang-157840175/"><img src="https://img.shields.io/badge/LinkedIn-26314F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:ruoxiwg@gmail.com"><img src="https://img.shields.io/badge/Email-26314F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open%20to%20Data%20Analyst%20roles-8A6B80?style=for-the-badge" alt="Open to Data Analyst roles">
+</p>
 
-### 🙋‍♀️ About me
-- ⚖️ **Master's degree in Private Wealth Law** (Université Paris-Panthéon-Assas), experience as a notary's associate and in law firms
-- 💶 **International Certificate in Corporate Finance** (HEC Paris)
-- 📊 **Data Analyst** certified by **Le Wagon** (2026), now **Teaching Assistant** in Data Analytics at Le Wagon Paris
-- 🔐 Comfortable with **data quality, GDPR and compliance**: I know what the data means *and* what you are allowed to do with it
-- 🎯 Looking for a **Data Analyst** role in **Paris**, ideally in **banking, wealth management, insurance, legal tech or data governance**
-- 🌍 French · Mandarin · English
-- 🎶 When I'm not querying data: transverse flute, yoga and pilates
+### About me
 
-### 🚀 Projects
+Before data, I spent eight years in law, reading contracts, deeds and balance sheets.
+My **Master's degree in Private Wealth Law** (Paris-Panthéon-Assas), my **Corporate Finance certificate** (HEC Paris) and my year as a **notary's associate** taught me to be precise, to check every source and to know what the data is allowed to say.
 
-| Project | What it answers | Stack |
-|---|---|---|
-| [📚🎬 **From Page to Premiere**](https://github.com/ruoxiwg/From_Page_to_Premiere) | Which book should be the next blockbuster? A scoring model on 15.6k films and 24k books that recommends books to adapt, a budget and a director. *Project lead, team of 5.* | SQL · BigQuery · Data Studio · Python |
-| *More projects coming soon* | | |
+Today I am a **Data Analyst** certified by **Le Wagon**, where I also work as a **Teaching Assistant**.
+I would love to join a team in **Paris**, ideally in banking, wealth management, insurance, legal tech or data governance.
 
-<a href="https://github.com/ruoxiwg/From_Page_to_Premiere"><img src="https://raw.githubusercontent.com/ruoxiwg/From_Page_to_Premiere/main/images/banner.png" alt="From Page to Premiere" width="600"></a>
+<sub>I speak French, Mandarin and English. Off screen: transverse flute, yoga and pilates.</sub>
 
-### 🛠️ Toolbox
+### Projects
 
-**Analysis** &nbsp;
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat&logo=googlesheets&logoColor=white)
+<a href="https://github.com/ruoxiwg/From_Page_to_Premiere"><img src="assets/project-01-from-page-to-premiere.png" alt="Project 1: From Page to Premiere, which book should be the next blockbuster?" width="100%"></a>
 
-**Data engineering** &nbsp;
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)
-![Fivetran](https://img.shields.io/badge/Fivetran-0073FF?style=flat&logo=fivetran&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=flat&logo=zapier&logoColor=white)
+<sub>More projects coming soon.</sub>
 
-**Visualisation** &nbsp;
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Looker](https://img.shields.io/badge/Looker%20%2F%20Data%20Studio-4285F4?style=flat&logo=looker&logoColor=white)
+### Toolbox
 
-**Environment** &nbsp;
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
-![Git](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Google Tag Manager](https://img.shields.io/badge/Tag%20Manager-246FDB?style=flat&logo=googletagmanager&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/SQL-26314F?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/Python-26314F?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/BigQuery-26314F?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery">
+  <img src="https://img.shields.io/badge/dbt-26314F?style=flat-square&logo=dbt&logoColor=white" alt="dbt">
+  <img src="https://img.shields.io/badge/Fivetran-26314F?style=flat-square&logo=fivetran&logoColor=white" alt="Fivetran">
+  <img src="https://img.shields.io/badge/Power%20BI-26314F?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI">
+  <img src="https://img.shields.io/badge/Data%20Studio-26314F?style=flat-square&logo=looker&logoColor=white" alt="Data Studio">
+  <img src="https://img.shields.io/badge/Excel-26314F?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel">
+  <img src="https://img.shields.io/badge/Google%20Sheets-26314F?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets">
+  <img src="https://img.shields.io/badge/Zapier-26314F?style=flat-square&logo=zapier&logoColor=white" alt="Zapier">
+  <img src="https://img.shields.io/badge/Tag%20Manager-26314F?style=flat-square&logo=googletagmanager&logoColor=white" alt="Tag Manager">
+  <img src="https://img.shields.io/badge/Colab-26314F?style=flat-square&logo=googlecolab&logoColor=white" alt="Colab">
+  <img src="https://img.shields.io/badge/VS%20Code-26314F?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
+  <img src="https://img.shields.io/badge/Git-26314F?style=flat-square&logo=git&logoColor=white" alt="Git">
+</p>
 
-### 📫 Let's talk
-Happy to chat about data, finance, law — or which book deserves a movie next.
+<sub>Also: statistics, data collection, machine learning basics and GDPR compliance.</sub>
