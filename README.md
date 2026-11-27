@@ -10,13 +10,14 @@
 
 ### About me
 
-Before data, I spent eight years in law, reading contracts, deeds and balance sheets.
-My **Master's degree in Private Wealth Law** (Paris-Panthéon-Assas), my **Corporate Finance certificate** (HEC Paris) and my year as a **notary's associate** taught me to be precise, to check every source and to know what the data is allowed to say.
+Before data, I studied and practised law, reading contracts, deeds and case files.
+My **Master's degree in Private Wealth Law** (Paris-Panthéon-Assas) and my experience in a notary's office and in law firms taught me to be precise, to check every source and to know what the data is allowed to say.
 
-Today I am a **Data Analyst** certified by **Le Wagon**, where I also work as a **Teaching Assistant**.
-I would love to join a team in **Paris**, ideally in banking, wealth management, insurance, legal tech or data governance.
+Curious about how technology is changing the law, I completed a **university diploma in the Digital Transformation of Law** (Paris 1 Panthéon-Sorbonne), focused on legal tech, data and AI, and became a **Data Analyst** certified by **Le Wagon**, where I now work as a **Teaching Assistant**.
 
-<sub>I speak French, Mandarin and English. Off screen: transverse flute, yoga and pilates.</sub>
+I would love to join a team in **Paris**, ideally in legal tech, data governance and compliance, or in banking and insurance.
+
+<sub>Also: Corporate Finance certificate (HEC Paris). I speak French, Mandarin and English. Off screen: transverse flute, yoga and pilates.</sub>
 
 ### Projects
 
