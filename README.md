@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Hello, I'm Ruoxi Wang, Data Analyst in Paris with a background in law" width="100%">
+  <img src="assets/banner-v2.png" alt="Hello, I'm Ruoxi Wang, Data Analyst in Paris with a background in law" width="100%">
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@ I would love to join a team in **Paris**, ideally in legal tech, data governance
 
 <a href="https://github.com/ruoxiwg/From_Page_to_Premiere"><img src="assets/project-01-from-page-to-premiere.png" alt="Project 1: From Page to Premiere, which book should be the next blockbuster?" width="100%"></a>
 
-<sub>More projects coming soon.</sub>
+<a href="https://github.com/ruoxiwg/cnil-sanctions"><img src="assets/project-02-cnil-sanctions.png" alt="Project 2: CNIL Sanctions, what does breaking the GDPR really cost?" width="100%"></a>
 
 ### Toolbox
 
@@ -35,6 +35,7 @@ I would love to join a team in **Paris**, ideally in legal tech, data governance
   <img src="https://img.shields.io/badge/dbt-26314F?style=flat-square&logo=dbt&logoColor=white" alt="dbt">
   <img src="https://img.shields.io/badge/Fivetran-26314F?style=flat-square&logo=fivetran&logoColor=white" alt="Fivetran">
   <img src="https://img.shields.io/badge/Power%20BI-26314F?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI">
+  <img src="https://img.shields.io/badge/Tableau-26314F?style=flat-square&logo=tableau&logoColor=white" alt="Tableau">
   <img src="https://img.shields.io/badge/Data%20Studio-26314F?style=flat-square&logo=looker&logoColor=white" alt="Data Studio">
   <img src="https://img.shields.io/badge/Excel-26314F?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel">
   <img src="https://img.shields.io/badge/Google%20Sheets-26314F?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets">
@@ -45,4 +46,4 @@ I would love to join a team in **Paris**, ideally in legal tech, data governance
   <img src="https://img.shields.io/badge/Git-26314F?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-<sub>Also: statistics, data collection, machine learning basics and GDPR compliance.</sub>
+<sub>Also: statistics, regression, text mining, data collection, machine learning basics and GDPR compliance.</sub>
