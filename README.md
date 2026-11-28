@@ -17,7 +17,7 @@ Curious about how technology is changing the law, I completed a **university dip
 
 I would love to join a team in **Paris**, ideally in legal tech, data governance and compliance, or in banking and insurance.
 
-<sub>Also: Corporate Finance certificate (HEC Paris). I speak French, Mandarin and English. Off screen: transverse flute, yoga and pilates.</sub>
+<sub>Also: Corporate Finance certificate (HEC Paris). I speak French, Mandarin and English. Off screen: yoga, pilates, running and bootcamp workouts.</sub>
 
 ### Projects
 
